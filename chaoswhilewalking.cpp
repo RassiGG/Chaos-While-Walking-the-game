@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <ctype.h>
+#include <iostream>
 /*A História:
 Um explorador está perdido em um deserto
 com 100 pontos de vida e 3 cantis de água. A
