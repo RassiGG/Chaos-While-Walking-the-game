@@ -1,6 +1,5 @@
 #include <stdio.h>
 #include <ctype.h>
-#include <iostream>
 /*A História:
 Um explorador está perdido em um deserto
 com 100 pontos de vida e 3 cantis de água. A
@@ -30,39 +29,6 @@ interrompido imediatamente e a mensagem
 estiver vivo, a mensagem "Você foi
 r   esgatado!" aparece.*/
 char nameofplayer[100];
-
-
-
-int paginacapitulo2(){
-
-}
-
-int jogocapitulo2(){
-
-}
-
-int mainchapter2(){
-  int choose;
-  int creditsback;
-  printf("Chapter 2 - The Journey of Return \n (1)-Play \n(2)-Credits \n (3)-Quit \n (4)-Back to Chapter 1 \n (5)-Quit (6)- Switch Language ");
-  scanf("%i", &choose);
-  switch(choose){
-    case 1:
-    gamechapter2();
-    break;
-    case 2:
-    printf("Programmer - Leo Rassi, (1)-Back");
-    scanf("%i", &creditsback);
-    if(creditsback == 1){
-       mainchapter2();
-    }
-  }
-}
-
-gamechapter2(){
-
-}
-
 
 
 
@@ -226,7 +192,7 @@ scanf("%s", nameofplayer);
           main();
         }else if(winningcontrol == 2){
           game();
-        }else if(){
+        }else if(winningcontrol == 1){
           
         }        
       }
